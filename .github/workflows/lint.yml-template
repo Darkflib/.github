@@ -7,6 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with: { persist-credentials: false }
       - name: Set up Python
         if: contains('''${primary_language}''','python')
         uses: actions/setup-python@v7
