@@ -11,6 +11,9 @@ All notable changes to this project will be documented here.
 - Update actions: `github/codeql-action` v3 to v4,
   `release-drafter/release-drafter` v6 to v7, `actions/setup-python` v5 to v7,
   `actions/checkout` v4 to v7, and Python 3.12/3.13 to 3.14.
+- Stop `actions/checkout` persisting the job token in the CI and CodeQL
+  workflows, and add a seven-day cooldown to Dependabot version updates.
+  Apply both to the `*.yml-template` files.
 
 ## [0.1.0] - 2025-10-22
 - Initial release.
